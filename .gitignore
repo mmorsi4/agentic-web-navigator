@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+backend/trace_images/
+backend/agent_trace.log
+backend/agent_trace.md

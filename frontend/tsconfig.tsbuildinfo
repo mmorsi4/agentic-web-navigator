@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/actionexecutor.ts","./src/api.ts","./src/main.tsx","./src/types.ts","./src/usenavigator.ts","./src/components/actionlog.tsx","./src/components/cursoroverlay.tsx","./src/components/modeloutputpanel.tsx","./src/components/planpanel.tsx"],"version":"5.7.3"}
